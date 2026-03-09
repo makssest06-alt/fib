@@ -1,5 +1,4 @@
-start = int(input("Введите начало диапазона: "))
-end = int(input("Введите конец диапазона: "))
+start, end = map(int, input().split())
 
 fib_numbers = []
 a, b = 0, 1
